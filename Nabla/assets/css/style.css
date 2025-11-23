@@ -1,0 +1,281 @@
+
+
+/* Default settings---------------------------------*/ 
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style-type: none;
+}
+
+h1, h2, h3, h4, h5, h6{
+     font-family: "Abril Fatface", serif;
+}
+
+p, ul, li, .header__span{
+    font-family: "Ubuntu", sans-serif;
+}
+
+/* Header settings-------------------------------------*/
+header{
+    width: 100%;
+    height: 5%;
+    display: flex;
+    justify-content: center;
+}
+.header__content{
+    width: 80%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 26px;
+}
+.header__name{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
+}
+.header__logo{
+    width: 76px;
+    height: 23px;
+}
+.header__nav{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    color: #040062;
+    font-size: 16px;
+    font-weight: normal;
+}
+.header__button{
+    width: 163px;
+    height: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0013FF;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+/*Section "health" settings-------------------------------------*/
+.health{
+    width: 100%;
+    height: max-content;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 120px;
+}
+.health__content{
+    width: 80%;
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+    background-color: #C7E3E9;
+}
+.health__text{
+    color: #040062;
+    font-weight: normal;
+    text-align: center;
+    margin-top: 80px;
+}
+.health__text-first-row{
+    font-size: 60px;
+}
+.health__text-second-row{
+    font-size: 80px;
+}
+.health__text-third-row{
+    font-size: 100px;
+}
+.health__people{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 190px;
+    justify-content: center;
+}
+.health__people-left{
+    position: absolute;
+    bottom: -20px;
+    left: 30px;
+}
+.health__people-right{
+    position: absolute;
+    bottom: -20px;
+    right: 30px;
+}
+.health__people-big-letter{
+    display: flex;
+    flex-direction: row;
+    justify-self: center;
+    align-items: center;
+    gap: 34px;
+    margin-bottom: 90px;
+}
+.health__people-big-letter{
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    width: 40%;
+}
+.health__people-bigletter-line{
+    width: 25%;
+    height: 2px;
+    border: none;
+    background-color: #B3CCDB;
+}
+
+/*Block settings-------------------------------------*/
+.left, .right{
+    width: 100%;
+    height: max-content;
+    display: flex;
+    justify-content: center;
+}
+.left__content{
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+    height: max-content;
+}
+.left__content-image{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    background-color: #FEF1EF;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+.left__content-text{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding-top: 170px;
+}
+.left__h2{
+    font-size: 48px;
+    font-weight: normal;
+    color: #040062;
+    margin-left: 85px;
+    margin-right: 60px;
+}
+.left__p{
+    font-size: 18px;
+    color: #6D758D;
+    margin-left: 85px;
+    margin-right: 60px;
+}
+
+
+.right__content{
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+    height: max-content;
+}
+.right__content-image{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    background-color: #C7E3E9;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+.right__content-text{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding-top: 170px;
+}
+.right__h2{
+    font-size: 48px;
+    font-weight: normal;
+    color: #040062;
+    margin-left: 60px;
+    margin-right: 85px;
+}
+.right__p{
+    font-size: 18px;
+    color: #6D758D;
+    margin-left: 60px;
+    margin-right: 85px;
+}
+
+/*footer settings------------------------------------*/
+footer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+    padding-bottom: 100px;
+}
+.footer__content{
+    width: 80%;
+    height: max-content;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.footer__content-logo-and-nav{
+    display: flex;
+    flex-direction: row;
+    width: 60%;
+    gap: 180px;
+}
+.footer__content-div-for-nav{
+    display: flex;
+    flex-direction: row;
+    gap: 120px;
+}
+.footer__nav-label{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.footer__nav{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: #6D758D;
+    font-size: 14px;
+}
+.footer__nav-label-h3{
+    font-size: 22px;
+    font-weight: normal;
+    font-family: "Ubuntu", sans-serif;
+    color:#040062;
+}
+.footer__logo{
+    width: 83px;
+    height: 23px;
+}
+.main__hr{
+    margin-top: 100px;
+}
+.footer__social-nav{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+.footer__text{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 24px;
+    color: #6D758D;
+    font-size: 14px;
+}
+u{
+    border-bottom: 1px solid #6D758D;
+}
